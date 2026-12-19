@@ -78,6 +78,29 @@ THEMES = [
     (('Celebrate the procedure you removed.', 'احتفل بالإجراء الذي ألغيته.'), ('From ten days to one is also a launch.', 'من عشرة أيام إلى يوم واحد إنجاز أيضًا.')),
 ]
 
+
+def skyline():
+    import random
+    rnd = random.Random(1993)
+    x = 0; parts = []; wins = []
+    while x < 1440:
+        w = rnd.choice([26, 34, 42, 50, 58]); h = rnd.choice([40, 60, 80, 110, 140, 170, 210]) if 300 < x < 1150 else rnd.choice([30, 45, 60, 80])
+        gap = rnd.choice([4, 8, 14])
+        top = 240 - h
+        kind = rnd.random()
+        if kind < .18:
+            parts.append(f'<path d="M{x} 240V{top+18}Q{x+w/2} {top-22} {x+w} {top+18}V240Z"/>')
+        elif kind < .3:
+            parts.append(f'<path d="M{x} 240V{top+10}L{x+w/2} {top-16}L{x+w} {top+10}V240Z"/>')
+        else:
+            parts.append(f'<rect x="{x}" y="{top}" width="{w}" height="{h}"/>')
+        for wy in range(int(top) + 12, 232, 11):
+            for wx in range(x + 5, x + w - 4, 8):
+                if rnd.random() < .16:
+                    wins.append(f'<rect x="{wx}" y="{wy}" width="3" height="4" style="--t:{rnd.random()*6:.2f}s"/>')
+        x += w + gap
+    return '<svg class="skyline" viewBox="0 0 1440 240" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><g class="sk-b">' + ''.join(parts) + '</g><g class="sk-w">' + ''.join(wins) + '</g></svg>'
+
 def lang_href():
     return 'ar/' if LANG == 'en' else '../'
 
@@ -156,7 +179,7 @@ def page():
     career = chap('career', '02', ch['career'][2], f'''
   <p class="intro" data-reveal>{T('Eight stations on one frequency. Pick a year on the dial.', 'ثماني محطات على تردد واحد. اختر سنة على المؤشر.')}</p>
   <div class="tuner" data-reveal data-live>
-    <div class="dial" aria-hidden="true"><div class="scale" dir="ltr"><span>1993</span><span>2000</span><span>2010</span><span>2020</span><span>2026</span></div><div class="ticks" dir="ltr">{ticks}</div><div class="needle" dir="ltr"></div></div>
+    <div class="radio-top" aria-hidden="true"><span class="grille"></span><span class="knob"><i></i></span></div><div class="dial" aria-hidden="true"><span class="dial-glass"></span><div class="scale" dir="ltr"><span>1993</span><span>2000</span><span>2010</span><span>2020</span><span>2026</span></div><div class="ticks" dir="ltr">{ticks}</div><div class="needle" dir="ltr"></div></div>
     <div class="st-row" role="tablist" aria-label="{T('Career stations', 'محطات المسيرة')}" dir="ltr">{stations_btn}</div>
     <div class="panels">{stations_panel}</div>
     <div class="tuner-foot"><button type="button" class="auto" aria-pressed="true">{T('Auto-tune', 'تنقّل تلقائي')}</button><a class="txt-link" href="{LINKEDIN}details/experience/" target="_blank" rel="noopener">{T('Full experience on LinkedIn', 'الخبرة كاملة على لينكدإن')} {icon('arrow','ico arr',18)}</a></div>
@@ -179,7 +202,7 @@ def page():
     </div>
   </div>
   <div class="book" data-reveal>
-    <div class="book-spine" aria-hidden="true"><span>Beyond Intelligence</span></div>
+    <div class="book3d" aria-hidden="true"><div class="bk"><div class="bk-front"><span class="bk-t">Beyond<br>Intelligence</span><span class="bk-a">Abdulla AlJassmi</span><span class="bk-sun"></span></div><div class="bk-spine"><span>Beyond Intelligence</span></div><div class="bk-pages"></div></div></div>
     <div class="book-txt">
       <p class="kicker">{T('The book', 'الكتاب')}</p>
       <h3>Beyond Intelligence</h3>
@@ -258,7 +281,7 @@ def page():
 </header>
 <main id="top">
 <section class="hero" data-live>
-  <canvas class="stars" aria-hidden="true"></canvas>
+  <canvas class="stars" aria-hidden="true"></canvas><span class="cloud c1" aria-hidden="true"></span><span class="cloud c2" aria-hidden="true"></span><span class="haze" aria-hidden="true"></span>{skyline()}
   <div class="hero-in">
     <div class="hero-txt">
       <p class="h-kicker" data-in style="--d:120ms">{T('Doha · since 1993', 'الدوحة · منذ 1993')}</p>

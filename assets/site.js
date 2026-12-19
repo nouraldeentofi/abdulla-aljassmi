@@ -77,7 +77,7 @@ if(tuner){const tabs=[...tuner.querySelectorAll('[role=tab]')],pans=[...tuner.qu
   const sel=(k,focus)=>{cur=(k+tabs.length)%tabs.length;tabs.forEach((t,i)=>{const s=i===cur;t.setAttribute('aria-selected',s);t.tabIndex=s?0:-1;});
     pans.forEach((p,i)=>{p.classList.toggle('on',i===cur);i===cur?p.removeAttribute('aria-hidden'):p.setAttribute('aria-hidden','true');});
     ticks.forEach((t,i)=>t.classList.toggle('on',i===cur));
-    tuner.style.setProperty('--nx',getComputedStyle(ticks[cur]).getPropertyValue('--x'));
+    const nx=getComputedStyle(ticks[cur]).getPropertyValue('--x');tuner.style.setProperty('--nx',nx);tuner.style.setProperty('--kr',(parseFloat(nx)*300-150).toFixed(1)+'deg');
     if(focus)tabs[cur].focus();};
   const stop=()=>{on=false;auto.setAttribute('aria-pressed','false');clearInterval(timer);};
   const start=()=>{on=true;auto.setAttribute('aria-pressed','true');clearInterval(timer);timer=setInterval(()=>{if(vis(tuner)&&!d.hidden)sel(cur+1);},5200);};
