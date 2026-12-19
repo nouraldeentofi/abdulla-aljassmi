@@ -1,0 +1,40 @@
+# Abdulla AlJassmi
+
+> Qatari technology leader in telecom and technology since 1993. Senior Technology Advisor to the President’s Office, Communications Regulatory Authority (CRA), Qatar. Author of Beyond Intelligence. Honorary Chairman, IPv6 Council Qatar.
+
+- English: https://nouraldeentofi.github.io/abdulla-aljassmi/
+- العربية: https://nouraldeentofi.github.io/abdulla-aljassmi/ar/
+- LinkedIn: https://www.linkedin.com/in/ajassmi/
+
+## Career
+- 1993: National Switching Technician → Engineer — Ooredoo Qatar (1993 – 2001). Started on Qatar’s national switching network in 1993. Engineer from 1995, then National Switching Manager Coordinator in 2000.
+- 2001: Head of Marketing & Sales, Key Customers — Ooredoo Qatar (2001 – 2002). Rebuilt the marketing and sales teams with clear processes and KPIs per service. Brought customer complaints down to zero.
+- 2002: Head of Telecom Economics & Tariff Settlement — Ooredoo Qatar (2002 – 2006). Annual gross margin on international routes grew from 50% to 80%. New tariff cost models grew revenue by 30%; forecasts ran at 98% accuracy.
+- 2008: Assistant COO, special project — Ooredoo Qatar (2008). Built the business performance dashboard executives used to follow the business every day. Designed “what-if” models for planning in a fast-changing market.
+- 2009: Senior Procurement & Contract Manager — Ooredoo Group (2009 – 2015). Set up group procurement as a standalone department with its own policy and strategy. US$5.5 million (QR 20 million) in savings year on year, and a Qatarisation career plan.
+- 2017: Technical Affairs Department Director — Communications Regulatory Authority (2017 – 2021). Led the .qa domain, numbering & interconnection, telecom infrastructure and next-generation technology. Established the Qatar Internet Exchange and saved over QR 800K.
+- 2021: President & Founder · Chairman — Eight Dimension · ISOC Qatar · IEEE (2021 – 2023). Founded Eight Dimension, a Qatari consultancy with experts in 126 countries. Chaired the Internet Society’s Qatar chapter and the IEEE Qatar Blockchain Group.
+- 2024: Senior Technology Advisor, President’s Office — Communications Regulatory Authority (2024 – today). Advising on digital infrastructure, emerging technology and policy frameworks. Honorary Chairman of the IPv6 Council since December 2024.
+
+## Built
+- Qatar Internet Exchange: qix.qa — local traffic stays local.
+- IPv6 taskforce → IPv6 Council Qatar: Founded in 2018; I became its president, and today its honorary chairman.
+- Smart City Framework: Developed at CRA for Qatar.
+- Technical standards: For infrastructure, mobile sites and data centres.
+- Disaster Recovery Framework: Established for the sector at CRA.
+- Research partnerships: MoUs with College of the North Atlantic, Qatar University and Carnegie Mellon University.
+- Group procurement at Ooredoo: A standalone department, its policy and its team.
+- AI readiness guide: Published through Eight Dimension for the government and private sectors.
+
+## Education
+- MA in IT Technology (Global Leadership Program), KAIST, South Korea, 2006–2008, honours; dissertation “Free Internet Access: Policy Implications and Business Models”, published in IEEE.
+- BEng Telecommunication Engineering, University of Essex, 1998–2000.
+- Diploma in Telecommunications Engineering, Farnborough College of Technology.
+- Chief AI Officer (CAIO) program, World of AI University.
+
+## Ideas
+- The Organizational Growth Paradox: 10 people = 45 potential communication channels, 20 = 190, 40 = 780, 100 = 4,950. Headcount grows linearly, coordination complexity quadratically.
+- Cybersecurity needs awareness, not fear. On AI-speed attacks and post-quantum readiness.
+- “Developed in Qatar.” Software the world subscribes to, built by Qatari minds.
+- Leaders who make leaders. Should preparing the next line be part of every promotion?
+- Celebrate the procedure you removed. From ten days to one is also a launch.
