@@ -17,13 +17,11 @@
 - 2024: Senior Technology Advisor, President’s Office — Communications Regulatory Authority (2024 – today). Advising on digital infrastructure, emerging technology and policy frameworks. Honorary Chairman of the IPv6 Council since December 2024.
 
 ## Built
-- Qatar Internet Exchange: qix.qa — local traffic stays local.
-- IPv6 taskforce → IPv6 Council Qatar: Founded in 2018; I became its president, and today its honorary chairman.
+- IPv6 Council Qatar: Founded in 2018; I became its president, and today its honorary chairman.
 - Smart City Framework: Developed at CRA for Qatar.
-- Technical standards: For infrastructure, mobile sites and data centres.
 - Disaster Recovery Framework: Established for the sector at CRA.
 - Research partnerships: MoUs with College of the North Atlantic, Qatar University and Carnegie Mellon University.
-- Group procurement at Ooredoo: A standalone department, its policy and its team.
+- Business performance dashboard: Built in 2008 for Ooredoo Qatar’s executives to follow the business every day.
 - AI readiness guide: Published through Eight Dimension for the government and private sectors.
 
 ## Education
@@ -34,7 +32,7 @@
 
 ## Ideas
 - The Organizational Growth Paradox: 10 people = 45 potential communication channels, 20 = 190, 40 = 780, 100 = 4,950. Headcount grows linearly, coordination complexity quadratically.
-- Cybersecurity needs awareness, not fear. On AI-speed attacks and post-quantum readiness.
-- “Developed in Qatar.” Software the world subscribes to, built by Qatari minds.
-- Leaders who make leaders. Should preparing the next line be part of every promotion?
-- Celebrate the procedure you removed. From ten days to one is also a launch.
+- Simplify before you scale. Every new person adds channels faster than output. Measure the steps a team removed, not only the ones it added: cutting a procedure from ten days to one is a launch too.
+- Build it here. “Developed in Qatar” and “Tested in Qatar” should be labels the world subscribes to. Digital sovereignty starts with what we can build ourselves.
+- Awareness, not fear. Security improves when people understand the risk, from attacks at AI speed to post-quantum readiness, not when they are scared of it.
+- Leaders who make leaders. Preparing the next line should count in every promotion. At CRA, a young Qatari I worked with was ready to lead within two years.

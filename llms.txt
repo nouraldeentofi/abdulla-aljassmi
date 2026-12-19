@@ -17,13 +17,11 @@
 - 2024: Senior Technology Advisor, President’s Office — Communications Regulatory Authority (2024 – today). Advising on digital infrastructure, emerging technology and policy frameworks. Honorary Chairman of the IPv6 Council since December 2024.
 
 ## Built
-- Qatar Internet Exchange: qix.qa — local traffic stays local.
-- IPv6 taskforce → IPv6 Council Qatar: Founded in 2018; I became its president, and today its honorary chairman.
+- IPv6 Council Qatar: Founded in 2018; I became its president, and today its honorary chairman.
 - Smart City Framework: Developed at CRA for Qatar.
-- Technical standards: For infrastructure, mobile sites and data centres.
 - Disaster Recovery Framework: Established for the sector at CRA.
 - Research partnerships: MoUs with College of the North Atlantic, Qatar University and Carnegie Mellon University.
-- Group procurement at Ooredoo: A standalone department, its policy and its team.
+- Business performance dashboard: Built in 2008 for Ooredoo Qatar’s executives to follow the business every day.
 - AI readiness guide: Published through Eight Dimension for the government and private sectors.
 
 ## Education
