@@ -26,6 +26,7 @@
 :lang(ar){--display:"Amiri","Fraunces Fallback",serif;--body:"Vazirmatn","Vazir Fallback",Tahoma,sans-serif;
   --fs-0:clamp(1.05rem,1rem + .2vw,1.15rem);--fs-1:clamp(1.22rem,1.14rem + .35vw,1.42rem);--fs-2:clamp(1.55rem,1.38rem + .75vw,1.95rem);--fs-3:clamp(2rem,1.62rem + 1.7vw,2.85rem);--fs-4:clamp(2.5rem,1.8rem + 3.4vw,4.6rem)}
 *,*::before,*::after{box-sizing:border-box}
+[hidden]{display:none!important}
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:84px}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @view-transition{navigation:auto}
